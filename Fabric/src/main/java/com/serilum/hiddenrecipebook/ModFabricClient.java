@@ -4,6 +4,7 @@ import com.natamus.collective.check.ShouldLoadCheck;
 import com.serilum.hiddenrecipebook.data.Variables;
 import com.serilum.hiddenrecipebook.events.BookGUIEvent;
 import com.serilum.hiddenrecipebook.util.Reference;
+import com.serilum.hiddenrecipebook.util.Util;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
@@ -26,15 +27,12 @@ public class ModFabricClient implements ClientModInitializer {
 		ScreenEvents.AFTER_INIT.register((Minecraft client, Screen screen, int scaledWidth, int scaledHeight) -> {
 			BookGUIEvent.onGUIScreen(client, screen, scaledWidth, scaledHeight);
 
-			if (screen != null) {
-				String guiname = screen.getTitle().getString().toLowerCase();
-				if (guiname.equalsIgnoreCase("crafting") || guiname.equalsIgnoreCase("furnace")) {
-					ScreenKeyboardEvents.afterKeyPress(screen).register((eventScreen, context) -> {
-						if (Variables.hotkey.matches(context)) {
-							BookGUIEvent.onHotkeyPress();
-						}
-					});
-				}
+			if (Util.isRecipeBookScreen(screen)) {
+				ScreenKeyboardEvents.afterKeyPress(screen).register((eventScreen, context) -> {
+					if (Variables.hotkey.matches(context)) {
+						BookGUIEvent.onHotkeyPress();
+					}
+				});
 			}
 		});
 	}

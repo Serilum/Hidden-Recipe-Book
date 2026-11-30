@@ -17,6 +17,6 @@ public class ModCommon {
 	}
 
 	public static void registerHotkeys() {
-		Variables.hotkey = Services.REGISTERKEYMAPPING.registerKeyMapping("hiddenrecipebook.key.togglebook", InputConstants.KEY_TAB,"key.categories.misc");
+		Variables.hotkey = Services.REGISTERKEYMAPPING.registerKeyMapping("collective.hiddenrecipebook.key.togglebook", InputConstants.KEY_TAB,"key.categories.misc");
 	}
 }

@@ -1,6 +1,6 @@
 package com.serilum.hiddenrecipebook.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.hiddenrecipebook.util.Reference;
 
 import java.util.Arrays;

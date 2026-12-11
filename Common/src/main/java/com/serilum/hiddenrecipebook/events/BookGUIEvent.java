@@ -1,6 +1,6 @@
 package com.serilum.hiddenrecipebook.events;
 
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.hiddenrecipebook.config.ConfigHandler;
 import com.serilum.hiddenrecipebook.data.Variables;
 import com.serilum.hiddenrecipebook.util.Util;
@@ -26,7 +26,7 @@ public class BookGUIEvent {
 			return;
 		}
 
-		recipeBookButton.visible = showBook;
+		recipeBookButton.setVisible(showBook);
 	}
 
 	public static void onHotkeyPress() {
@@ -60,7 +60,7 @@ public class BookGUIEvent {
 			}
 
 			if (recipeBookButton != null) {
-				recipeBookButton.visible = showBook;
+				recipeBookButton.setVisible(showBook);
 			}
 
 			if (ConfigHandler.showMessageOnRecipeBookToggle) {

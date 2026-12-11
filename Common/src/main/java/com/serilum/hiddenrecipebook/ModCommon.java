@@ -1,6 +1,6 @@
 package com.serilum.hiddenrecipebook;
 
-import com.natamus.collective.services.Services;
+import com.serilum.collective.services.Services;
 import com.serilum.hiddenrecipebook.config.ConfigHandler;
 import com.serilum.hiddenrecipebook.data.Variables;
 import com.mojang.blaze3d.platform.InputConstants;

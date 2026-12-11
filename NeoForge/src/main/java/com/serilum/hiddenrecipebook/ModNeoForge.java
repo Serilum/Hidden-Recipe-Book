@@ -1,7 +1,7 @@
 package com.serilum.hiddenrecipebook;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.hiddenrecipebook.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.hiddenrecipebook.neoforge.events.NeoForgeBookGUIEvent;
 import com.serilum.hiddenrecipebook.util.Reference;

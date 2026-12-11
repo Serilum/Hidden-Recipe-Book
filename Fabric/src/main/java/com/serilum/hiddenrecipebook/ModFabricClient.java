@@ -1,6 +1,6 @@
 package com.serilum.hiddenrecipebook;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.hiddenrecipebook.data.Variables;
 import com.serilum.hiddenrecipebook.events.BookGUIEvent;
 import com.serilum.hiddenrecipebook.util.Reference;

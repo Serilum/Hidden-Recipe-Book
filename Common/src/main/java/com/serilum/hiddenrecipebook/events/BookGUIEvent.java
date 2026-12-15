@@ -48,11 +48,12 @@ public class BookGUIEvent {
 			return;
 		}
 
-		if (!Util.isRecipeBookScreen(Variables.mc.screen)) {
+		Minecraft mc = Minecraft.getInstance();
+		if (!Util.isRecipeBookScreen(mc.screen)) {
 			return;
 		}
 
-		if (Variables.mc.player != null) {
+		if (mc.player != null) {
 			Date now = new Date();
 			if (lastPress != null) {
 				long ms = (now.getTime()-lastPress.getTime());
@@ -78,7 +79,7 @@ public class BookGUIEvent {
 			}
 
 			if (ConfigHandler.showMessageOnRecipeBookToggle) {
-				MessageFunctions.sendMessage(Variables.mc.player, message, ChatFormatting.DARK_GREEN);
+				MessageFunctions.sendMessage(mc.player, message, ChatFormatting.DARK_GREEN);
 			}
 		}
 	}

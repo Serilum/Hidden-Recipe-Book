@@ -2,7 +2,6 @@ package com.serilum.hiddenrecipebook.events;
 
 import com.natamus.collective.functions.MessageFunctions;
 import com.serilum.hiddenrecipebook.config.ConfigHandler;
-import com.serilum.hiddenrecipebook.data.Variables;
 import com.serilum.hiddenrecipebook.util.Util;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
@@ -34,11 +33,12 @@ public class BookGUIEvent {
 			return;
 		}
 
-		if (!Util.isRecipeBookScreen(Variables.mc.gui.screen())) {
+		Minecraft mc = Minecraft.getInstance();
+		if (!Util.isRecipeBookScreen(mc.gui.screen())) {
 			return;
 		}
 
-		if (Variables.mc.player != null) {
+		if (mc.player != null) {
 			Date now = new Date();
 			if (lastPress != null) {
 				long ms = (now.getTime()-lastPress.getTime());
@@ -64,7 +64,7 @@ public class BookGUIEvent {
 			}
 
 			if (ConfigHandler.showMessageOnRecipeBookToggle) {
-				MessageFunctions.sendMessage(Variables.mc.player, message, ChatFormatting.DARK_GREEN);
+				MessageFunctions.sendMessage(mc.player, message, ChatFormatting.DARK_GREEN);
 			}
 		}
 	}
